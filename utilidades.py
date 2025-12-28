@@ -24,3 +24,10 @@ def ArchivoTxt(lista2):
     with open(nombre_archivo, "a") as archivo:
         for num in lista2:
             archivo.write(f"{num}\n")
+
+def SintaxisSimpre(lista2):
+    nombre_archivo = "resultado.txt"
+    with open(nombre_archivo, "a") as archivo:
+        archivo.write("-- nueva ejecucion --\n")
+        for num in lista2:
+            archivo.write(f"{num}\n")

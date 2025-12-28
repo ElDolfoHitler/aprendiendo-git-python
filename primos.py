@@ -9,4 +9,4 @@ for i in range(tam):
 
 lista2 = ut.utilidades(lista)
 
-ut.ArchivoTxt(lista2)
+ut.SintaxisSimpre(lista2)
