@@ -32,16 +32,23 @@ def SintaxisSimpre(lista2):
     
 
     with open(nombre_archivo, "r") as archivo:
-        contenido = archivo.readlines() 
-        existentes = [linea.strip() for linea in contenido]
-
-    print("existentes ", existentes)
+        contenido = archivo.readlines()
+        existentes = []
+        for linea in contenido:
+            limpio = linea.strip()
+            if limpio.isdigit():
+                existentes.append(int(limpio))
 
     for num in lista2:
         existentes.append(num)
 
-    print(existentes)
+    lista_final = sorted(list(set(existentes)))
 
-    # with open(nombre_archivo, "a") as archivo:
-    #     for num in existentes:
-    #         archivo.write(f"{num}\n")
+    print(lista_final)
+
+    with open(nombre_archivo, "w"):
+        pass
+
+    with open(nombre_archivo, "a") as archivo:
+        for num in lista_final:
+            archivo.write(f"{num}\n")
