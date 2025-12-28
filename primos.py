@@ -7,4 +7,6 @@ for i in range(tam):
     x = int(input("dame un numero: "))
     lista.append(x)
 
-ut.utilidades(lista)
+lista2 = ut.utilidades(lista)
+
+ut.ArchivoTxt(lista2)

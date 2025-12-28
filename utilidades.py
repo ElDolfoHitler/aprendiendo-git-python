@@ -1,3 +1,4 @@
+import os
 def utilidades(lista):
     lista2 = []
     for num in lista:
@@ -9,3 +10,17 @@ def utilidades(lista):
             lista2.append(num)
 
     print(lista2)
+    return lista2
+
+def ArchivoTxt(lista2):
+    nombre_archivo = "resultado.txt"
+    if os.path.exists(nombre_archivo):
+        print("El archivo ya existe. No haré nada.")
+    else:
+        with open(nombre_archivo, "w") as archivo:
+            archivo.write("Lista de primos:\n")
+        print("Archivo creado con éxito.")
+    
+    with open(nombre_archivo, "a") as archivo:
+        for num in lista2:
+            archivo.write(f"{num}\n")
