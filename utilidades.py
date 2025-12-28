@@ -27,7 +27,21 @@ def ArchivoTxt(lista2):
 
 def SintaxisSimpre(lista2):
     nombre_archivo = "resultado.txt"
-    with open(nombre_archivo, "a") as archivo:
-        archivo.write("-- nueva ejecucion --\n")
-        for num in lista2:
-            archivo.write(f"{num}\n")
+    with open(nombre_archivo, "a"):
+        pass
+    
+
+    with open(nombre_archivo, "r") as archivo:
+        contenido = archivo.readlines() 
+        existentes = [linea.strip() for linea in contenido]
+
+    print("existentes ", existentes)
+
+    for num in lista2:
+        existentes.append(num)
+
+    print(existentes)
+
+    # with open(nombre_archivo, "a") as archivo:
+    #     for num in existentes:
+    #         archivo.write(f"{num}\n")
