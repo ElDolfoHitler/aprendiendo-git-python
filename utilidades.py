@@ -3,7 +3,7 @@ def utilidades(lista):
     lista2 = []
     for num in lista:
         cont = 0
-        for i in range(1, num + 1):
+        for i in range(1, int(num) + 1):
             if num % i == 0:
                 cont += 1
         if cont == 2:
@@ -31,6 +31,20 @@ def ArchivoLectura():
     with open(nombreArchivo, "a") as archivo:
         for num in lista:
             archivo.write(f"{num}, ")
+
+def LeerArchvo():
+    nombreArchivo = "archivoDeLectura"
+    with open(nombreArchivo, "r") as archivo:
+        contenido = archivo.read()
+
+    print(contenido)
+
+    lista_strings = contenido.split(',')
+
+    lista_numeros = [int(n.strip()) for n in lista_strings if n.strip().isdigit()]
+
+    return lista_numeros
+
 
 def SintaxisSimpre(lista2):
     nombre_archivo = "resultado.txt"

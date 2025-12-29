@@ -4,6 +4,8 @@ import utilidades as ut
 
 ut.ArchivoLectura()
 
-# lista2 = ut.utilidades(lista)
+lista = ut.LeerArchvo()
 
-# ut.SintaxisSimpre(lista2)
+lista2 = ut.utilidades(lista)
+
+ut.SintaxisSimpre(lista2)
