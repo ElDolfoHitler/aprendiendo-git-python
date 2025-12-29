@@ -25,6 +25,13 @@ def ArchivoTxt(lista2):
         for num in lista2:
             archivo.write(f"{num}\n")
 
+def ArchivoLectura():
+    lista = [2, 3, 3, 5, 7, 8, 10, 11, 11, 11, 12, 13, 17, 10]
+    nombreArchivo = "archivoDeLectura"
+    with open(nombreArchivo, "a") as archivo:
+        for num in lista:
+            archivo.write(f"{num}, ")
+
 def SintaxisSimpre(lista2):
     nombre_archivo = "resultado.txt"
     with open(nombre_archivo, "a"):
