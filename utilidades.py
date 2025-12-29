@@ -43,7 +43,9 @@ def SintaxisSimpre(lista2):
 
     lista_final = sorted(list(set(existentes)))
 
+
     print("mensaje en rama azul", lista_final)
+    print("mensaje desde la rama roja", lista_final)
 
     with open(nombre_archivo, "w"):
         pass
