@@ -29,7 +29,6 @@ def SintaxisSimpre(lista2):
     nombre_archivo = "resultado.txt"
     with open(nombre_archivo, "a"):
         pass
-    
 
     with open(nombre_archivo, "r") as archivo:
         contenido = archivo.readlines()
@@ -44,7 +43,7 @@ def SintaxisSimpre(lista2):
 
     lista_final = sorted(list(set(existentes)))
 
-    print(lista_final)
+    print("mensaje en rama azul", lista_final)
 
     with open(nombre_archivo, "w"):
         pass
